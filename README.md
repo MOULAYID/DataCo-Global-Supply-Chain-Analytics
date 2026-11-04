@@ -1,16 +1,26 @@
 # DataCo Global Supply Chain Analytics & Executive Decision Support System
 
+[**Open interactive dashboard**](https://moulayid.github.io/DataCo-Global-Supply-Chain-Analytics/) · [Report a bug](https://github.com/MOULAYID/DataCo-Global-Supply-Chain-Analytics/issues/new) · [Suggest an improvement](https://github.com/MOULAYID/DataCo-Global-Supply-Chain-Analytics/issues/new) · [More projects](https://github.com/MOULAYID)
+
+![DataCo-Global-Supply-Chain-Analytics dashboard preview](https://raw.githubusercontent.com/MOULAYID/MOULAYID/main/assets/previews/dataco.png)
+
+<sub>Dashboard capture from the profile’s existing preview assets; open the demo above to explore.</sub>
+
+
 [![Spec-Driven Development](https://img.shields.io/badge/Methodology-Spec--Driven%20Development-blue.svg)](https://github.com/zekiriabd/SDD-Pro)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Vite React](https://img.shields.io/badge/Frontend-Vite%20%2B%20React-61DAFB.svg)](https://vitejs.dev/)
 [![Live Dashboard](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-emerald.svg)](https://MOULAYID.github.io/DataCo-Global-Supply-Chain-Analytics/)
-[![Tests Passed](https://img.shields.io/badge/Tests-Passed%20(3/3)-emerald.svg)](#)
 
 A portfolio project analysing the DataCo supply chain dataset to explore sales, profitability, delivery performance, and customer behaviour. It combines a Python data pipeline, statistical analysis, machine learning models, a Jupyter notebook, and an interactive 11-page web dashboard.
 
 🌐 **Live Interactive SaaS Dashboard**: [https://MOULAYID.github.io/DataCo-Global-Supply-Chain-Analytics/](https://MOULAYID.github.io/DataCo-Global-Supply-Chain-Analytics/)
 
 ---
+
+[Results](#results) · [Architecture](#architecture) · [Quick start](#quick-start) · [Machine learning](#machine-learning) · [Contributing](#contributing)
+
+<a id="results"></a>
 
 ## 🌟 Executive Key Performance Indicators (KPIs)
 
@@ -23,6 +33,8 @@ A portfolio project analysing the DataCo supply chain dataset to explore sales, 
 | **Active Customer Base**| **20,652 Users** | — | Top VIP segment accounts for 45% of total company profit |
 
 ---
+
+<a id="architecture"></a>
 
 ## 🛠️ System Architecture & Spec-Driven Development (SDD)
 
@@ -52,12 +64,28 @@ DataCo Global Supply Chain analysis/
 
 ---
 
+<a id="quick-start"></a>
+
 ## 🚀 Quickstart Guide
 
 ### 1. View Live Online Dashboard
 Open the deployed dashboard: [https://MOULAYID.github.io/DataCo-Global-Supply-Chain-Analytics/](https://MOULAYID.github.io/DataCo-Global-Supply-Chain-Analytics/)
 
 ### 2. Run Pipeline Locally
+
+Requires Python 3.10+; the dashboard also requires Node.js and npm compatible with its [package dependencies](dashboard/package.json).
+
+```bash
+git clone https://github.com/MOULAYID/DataCo-Global-Supply-Chain-Analytics.git
+cd DataCo-Global-Supply-Chain-Analytics
+python -m venv .venv
+# macOS/Linux: source .venv/bin/activate
+# Windows PowerShell: .venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+Place `DataCoSupplyChainDataset.csv` in the repository root before running the pipeline; the [loader](src/data/loader.py) expects that exact filename.
+
 ```bash
 # Run master orchestration pipeline (cleaning, feature engineering, stats, ML, JSON export)
 python run_pipeline.py
@@ -71,6 +99,8 @@ npm run dev
 ```
 
 ---
+
+<a id="machine-learning"></a>
 
 ## 🤖 Machine Learning Predictive Suite
 
@@ -96,3 +126,16 @@ The interactive dashboard (built with Vite + React + Tailwind CSS + Lucide Icons
 9. **Fraud & Risk Management**: Suspected fraud breakdown & risk vector scoring.
 10. **Forecasting & ML Suite**: 30-day forecast curves & feature importance charts.
 11. **KPI SLA Scorecard**: Benchmark target vs actual compliance indicators.
+
+
+## Contributing
+
+Try the dashboard, then [open an issue](https://github.com/MOULAYID/DataCo-Global-Supply-Chain-Analytics/issues) with a reproducible bug, a data-quality question, or a suggested analysis. For code changes, explain the intended change and validation in your pull request.
+
+## Follow the project
+
+Star this repository to bookmark it, or [follow @MOULAYID](https://github.com/MOULAYID) for more analytics projects. To receive repository notifications, use GitHub’s **Watch** menu and choose the updates you want.
+
+## Acknowledgments
+
+README navigation, preview, setup, and contribution structure adapted from [Best README Template](https://github.com/othneildrew/Best-README-Template).
