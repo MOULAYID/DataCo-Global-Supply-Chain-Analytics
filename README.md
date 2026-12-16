@@ -1,5 +1,13 @@
 # DataCo Global Supply Chain Analytics & Executive Decision Support System
 
+A supply chain analytics case study using the DataCo dataset. The Python pipeline and notebook support an interactive dashboard for exploring sales, profitability, delivery performance, and customer behavior.
+
+## Start here
+
+- [Executive report](reports/executive_report.md) summarizes the analysis for business readers.
+- [Root-cause analysis](reports/root_cause_analysis.md) documents the follow-up investigation.
+- [Pipeline entry point](run_pipeline.py) and [analytics notebook](notebooks/01_DataCo_Executive_Supply_Chain_Analytics.ipynb) show the data preparation and analysis workflow.
+
 [**Open interactive dashboard**](https://moulayid.github.io/DataCo-Global-Supply-Chain-Analytics/) · [Report a bug](https://github.com/MOULAYID/DataCo-Global-Supply-Chain-Analytics/issues/new) · [Suggest an improvement](https://github.com/MOULAYID/DataCo-Global-Supply-Chain-Analytics/issues/new) · [More projects](https://github.com/MOULAYID)
 
 ![DataCo-Global-Supply-Chain-Analytics dashboard preview](https://raw.githubusercontent.com/MOULAYID/MOULAYID/main/assets/previews/dataco.png)
