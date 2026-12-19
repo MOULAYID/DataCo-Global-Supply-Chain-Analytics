@@ -1,4 +1,4 @@
-name: Deploy Dashboard to GitHub Pages
+name: Validate Dashboard Build
 
 on:
   push:
@@ -6,16 +6,13 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: "pages"
-  cancel-in-progress: true
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: dashboard
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
@@ -23,25 +20,14 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
           cache: 'npm'
           cache-dependency-path: dashboard/package-lock.json
 
       - name: Install Dashboard Dependencies
-        run: |
-          cd dashboard
-          npm ci
+        run: npm ci
 
       - name: Build Dashboard App
         run: |
-          cd dashboard
-          npm run build
-
-      - name: Upload GitHub Pages Artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: dashboard/dist
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          npm run build -- --outDir dist
+          test -s dist/index.html
