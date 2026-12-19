@@ -16,7 +16,7 @@ A supply chain analytics case study using the DataCo dataset. The Python pipelin
 
 
 [![Spec-Driven Development](https://img.shields.io/badge/Methodology-Spec--Driven%20Development-blue.svg)](https://github.com/zekiriabd/SDD-Pro)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
 [![Vite React](https://img.shields.io/badge/Frontend-Vite%20%2B%20React-61DAFB.svg)](https://vitejs.dev/)
 [![Live Dashboard](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-emerald.svg)](https://MOULAYID.github.io/DataCo-Global-Supply-Chain-Analytics/)
 
@@ -81,7 +81,7 @@ Open the deployed dashboard: [https://MOULAYID.github.io/DataCo-Global-Supply-Ch
 
 ### 2. Run Pipeline Locally
 
-Requires Python 3.10+; the dashboard also requires Node.js and npm compatible with its [package dependencies](dashboard/package.json).
+Requires Python 3.11+; the dashboard also requires Node.js and npm compatible with its [package dependencies](dashboard/package.json).
 
 ```bash
 git clone https://github.com/MOULAYID/DataCo-Global-Supply-Chain-Analytics.git

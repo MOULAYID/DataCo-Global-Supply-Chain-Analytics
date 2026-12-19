@@ -15,7 +15,7 @@
 - **Executive Deliverables**: Slide-deck style markdown report (`reports/executive_report.md`) and operational root cause analysis (`reports/root_cause_analysis.md`).
 
 ## 3. Technology Stack Requirements
-- **Language**: Python 3.10+
+- **Language**: Python 3.11+
 - **Data Engineering & Analytics**: Pandas, NumPy, SciPy, Statsmodels, Scikit-Learn, LightGBM
 - **Visualizations**: Plotly, Matplotlib, Seaborn
 - **Dashboard**: Vite, React 18, Tailwind CSS, Recharts / Chart.js, Lucide Icons
